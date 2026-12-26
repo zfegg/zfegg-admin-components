@@ -1,6 +1,6 @@
 {
   "name": "@zfegg/admin-admin",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "license": "MIT",
   "author": "Moln <moln.xie@gmail.com>",
   "scripts": {
@@ -12,8 +12,8 @@
   "dependencies": {
     "@moln/data-source": "^0.5.5 || ^0.6.2",
     "@moln/react-ioc": "^0.1.2",
-    "@zfegg/admin-layout": "^0.2.0 || ^0.3.0 || ^0.4.0",
-    "@zfegg/admin-data-source-components": "^0.4.2",
+    "@zfegg/admin-layout": "^0.5.0",
+    "@zfegg/admin-data-source-components": "^0.5.0",
     "ahooks": "^3.1.2",
     "lodash": "*",
     "mobx": "^6.3.2",
