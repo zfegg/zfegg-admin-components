@@ -8,7 +8,15 @@ const Login: FC<ComponentProps<typeof AppLogin>> = (props) => {
 
     const http = useService<AxiosInstance>('request')
 
-    return <AppLogin onSubmit={(data) => http.post('/auth/login', data)} {...props} />
+    return (
+        <AppLogin
+            onSubmit={async (data) => (await http.post('/auth/login', data)).data}
+            onTotpSubmit={async (code) => {
+                await http.post('/auth/totp', {code})
+            }}
+            {...props}
+        />
+    )
 }
 
 export default Login

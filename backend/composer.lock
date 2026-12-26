@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c69edd6f649bdf6a40afc7a158dee0d1",
+    "content-hash": "56e4a67ed88f0d7dcc87d72d098659fe",
     "packages": [
         {
             "name": "akrabat/ip-address-middleware",
@@ -3314,21 +3314,21 @@
         },
         {
             "name": "opis/json-schema",
-            "version": "2.3.0",
+            "version": "2.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opis/json-schema.git",
-                "reference": "c48df6d7089a45f01e1c82432348f2d5976f9bfb"
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opis/json-schema/zipball/c48df6d7089a45f01e1c82432348f2d5976f9bfb",
-                "reference": "c48df6d7089a45f01e1c82432348f2d5976f9bfb",
+                "url": "https://api.github.com/repos/opis/json-schema/zipball/fa37275e1604aee00d2868a22c432302e4455751",
+                "reference": "fa37275e1604aee00d2868a22c432302e4455751",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "opis/string": "^2.0",
+                "opis/string": "^2.1",
                 "opis/uri": "^1.0",
                 "php": "^7.4 || ^8.0"
             },
@@ -3373,22 +3373,22 @@
             ],
             "support": {
                 "issues": "https://github.com/opis/json-schema/issues",
-                "source": "https://github.com/opis/json-schema/tree/2.3.0"
+                "source": "https://github.com/opis/json-schema/tree/2.6.3"
             },
-            "time": "2022-01-08T20:38:03+00:00"
+            "time": "2026-11-24T20:14:32+00:00"
         },
         {
             "name": "opis/string",
-            "version": "2.0.1",
+            "version": "2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opis/string.git",
-                "reference": "9ebf1a1f873f502f6859d11210b25a4bf5d141e7"
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opis/string/zipball/9ebf1a1f873f502f6859d11210b25a4bf5d141e7",
-                "reference": "9ebf1a1f873f502f6859d11210b25a4bf5d141e7",
+                "url": "https://api.github.com/repos/opis/string/zipball/56523d2610f4bf77b7400644b4cadf578b157a11",
+                "reference": "56523d2610f4bf77b7400644b4cadf578b157a11",
                 "shasum": ""
             },
             "require": {
@@ -3435,22 +3435,22 @@
             ],
             "support": {
                 "issues": "https://github.com/opis/string/issues",
-                "source": "https://github.com/opis/string/tree/2.0.1"
+                "source": "https://github.com/opis/string/tree/2.2.0"
             },
-            "time": "2022-01-14T15:42:23+00:00"
+            "time": "2026-11-24T21:41:01+00:00"
         },
         {
             "name": "opis/uri",
-            "version": "1.1.0",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opis/uri.git",
-                "reference": "0f3ca49ab1a5e4a6681c286e0b2cc081b93a7d5a"
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opis/uri/zipball/0f3ca49ab1a5e4a6681c286e0b2cc081b93a7d5a",
-                "reference": "0f3ca49ab1a5e4a6681c286e0b2cc081b93a7d5a",
+                "url": "https://api.github.com/repos/opis/uri/zipball/d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
+                "reference": "d3d5d7fd43acb178d5dc16d2e1b18b2ab8235c47",
                 "shasum": ""
             },
             "require": {
@@ -3498,9 +3498,9 @@
             ],
             "support": {
                 "issues": "https://github.com/opis/uri/issues",
-                "source": "https://github.com/opis/uri/tree/1.1.0"
+                "source": "https://github.com/opis/uri/tree/1.2.0"
             },
-            "time": "2021-05-22T15:57:08+00:00"
+            "time": "2026-11-24T20:01:02+00:00"
         },
         {
             "name": "psr/cache",
@@ -3917,6 +3917,74 @@
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
             "time": "2024-09-11T13:17:53+00:00"
+        },
+        {
+            "name": "remotemerge/totp-php",
+            "version": "v1.3.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/remotemerge/totp-php.git",
+                "reference": "514d6dfdba6f5ca508726fe5f412a4a4cb193db8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/remotemerge/totp-php/zipball/514d6dfdba6f5ca508726fe5f412a4a4cb193db8",
+                "reference": "514d6dfdba6f5ca508726fe5f412a4a4cb193db8",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.95.2",
+                "phpunit/phpunit": "^10.5.63",
+                "rector/rector": "^2.4.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "RemoteMerge\\Totp\\": "src/Totp",
+                    "RemoteMerge\\Utils\\": "src/Utils",
+                    "RemoteMerge\\Message\\": "src/Message"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Madan Sapkota",
+                    "email": "contact+github@madansapkota.com",
+                    "homepage": "https://madansapkota.com"
+                }
+            ],
+            "description": "Lightweight, fast, and secure TOTP (2FA) authentication library for PHP — battle tested, dependency free, and ready for enterprise integration.",
+            "homepage": "https://github.com/remotemerge/totp-php",
+            "keywords": [
+                "2fa",
+                "Authentication",
+                "api-security",
+                "auth",
+                "hmac",
+                "multi-factor-authentication",
+                "one-time-password",
+                "otp",
+                "php-2fa",
+                "php-security",
+                "secure-authentication",
+                "security",
+                "time-based-otp",
+                "totp",
+                "two-factor",
+                "two-factor-authentication",
+                "web-security"
+            ],
+            "support": {
+                "issues": "https://github.com/remotemerge/totp-php/issues",
+                "source": "https://github.com/remotemerge/totp-php/tree/v1.3.0"
+            },
+            "time": "2026-05-21T10:41:27+00:00"
         },
         {
             "name": "roave/psr-container-doctrine",
@@ -5849,26 +5917,25 @@
         },
         {
             "name": "zfegg/content-validation",
-            "version": "5.5.0",
+            "version": "6.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zfegg/content-validation.git",
-                "reference": "4c9fb622fe664cd545afde44ac5b10e91ae71265"
+                "reference": "984840cb34e6c090096bca7e2668a9c60c18aa0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zfegg/content-validation/zipball/4c9fb622fe664cd545afde44ac5b10e91ae71265",
-                "reference": "4c9fb622fe664cd545afde44ac5b10e91ae71265",
+                "url": "https://api.github.com/repos/zfegg/content-validation/zipball/984840cb34e6c090096bca7e2668a9c60c18aa0e",
+                "reference": "984840cb34e6c090096bca7e2668a9c60c18aa0e",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "opis/json-schema": "^2.1",
-                "php": ">=7.4",
+                "php": ">=8.0",
                 "psr/http-server-middleware": "^1.0"
             },
             "require-dev": {
-                "doctrine/annotations": "^1.13",
                 "doctrine/cache": "^1.11",
                 "doctrine/orm": "^2.9 || ^3.0",
                 "ext-pdo": "*",
@@ -5876,10 +5943,10 @@
                 "laminas/laminas-eventmanager": "^3.0",
                 "laminas/laminas-filter": "^2.11",
                 "laminas/laminas-servicemanager": "^3.7 || ^4.0",
-                "laminas/laminas-validator": "^2.0",
-                "mezzio/mezzio-router": "^3.0",
+                "laminas/laminas-validator": ">=2.0",
+                "mezzio/mezzio-router": ">=3.0",
                 "phpspec/prophecy-phpunit": "^2.0",
-                "phpunit/phpunit": "9.5.16",
+                "phpunit/phpunit": "^9.5 || ^10.0",
                 "slevomat/coding-standard": "^7.0.12",
                 "slim/slim": "^4.8.1"
             },
@@ -5910,9 +5977,9 @@
             ],
             "support": {
                 "issues": "https://github.com/zfegg/content-validation/issues",
-                "source": "https://github.com/zfegg/content-validation/tree/6.0.0"
+                "source": "https://github.com/zfegg/content-validation/tree/6.1.0"
             },
-            "time": "2024-08-22T06:07:07+00:00"
+            "time": "2026-08-25T15:57:58+00:00"
         },
         {
             "name": "zfegg/doctrine-helper",

@@ -42,6 +42,12 @@ const ConfigProvider = {
             "element": <Login/>,
             priority: 1000,
         },
+        totpSetup: {
+            "name": "绑定两步验证",
+            "path": "/totp/setup",
+            Component: lazy(() => import('./pages/TotpSetup')),
+            priority: 1000,
+        },
         profile: {
             path: '/profile',
             name: '应用',

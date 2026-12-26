@@ -20,4 +20,17 @@ export default class ProfileService {
         const response = await this.http.post<UserProfile>('/user/profile', data);
         return response.data;
     }
+
+    async setupTotp(): Promise<{secret: string, otpauth_url: string}> {
+        const response = await this.http.post('/user/totp/setup');
+        return response.data;
+    }
+
+    async confirmTotp(code: string): Promise<void> {
+        await this.http.post('/user/totp/confirm', {code});
+    }
+
+    async disableTotp(password: string, code: string): Promise<void> {
+        await this.http.post('/user/totp/disable', {password, code});
+    }
 }

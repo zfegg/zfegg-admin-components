@@ -26,10 +26,34 @@ export const userSchema: BaseRootSchema = {
             "type": "integer",
             "readOnly": true
         },
+        "username": {
+            "type": "string",
+            "title": "用户名"
+        },
         "email": {
             "type": ["string", "null"],
             "title": "邮箱",
             "format": "email"
+        },
+        "mobile": {
+            "type": ["string", "null"],
+            "title": "手机号"
+        },
+        "totp_enabled": {
+            "type": "boolean",
+            "title": "两步验证",
+            "readOnly": true
+        },
+        "last_login_at": {
+            "type": ["string", "null"],
+            "title": "最近登录时间",
+            "format": "date-time",
+            "readOnly": true
+        },
+        "last_login_ip": {
+            "type": ["string", "null"],
+            "title": "最近登录 IP",
+            "readOnly": true
         },
         "password": {
             "type": "string",
@@ -85,11 +109,11 @@ export const userSchema: BaseRootSchema = {
             }
         }
     },
-    "required": ["real_name", "status", "admin"]
+    "required": ["username", "real_name", "status", "admin", "roles"]
 }
 
 export const addUserSchema = cloneDeep(userSchema)
-addUserSchema.required!.push("email", "password")
+addUserSchema.required!.push("password")
 
 
 const simpleUserSchema = filterSchemaByProperties(userSchema as object, ['id', 'real_name', 'email'])

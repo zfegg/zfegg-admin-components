@@ -3,8 +3,13 @@ import {User} from "@zfegg/admin-layout";
 
 export interface IUser extends User {
     id: number;
-    email?: string;
+    username: string;
+    email?: string | null;
+    mobile?: string | null;
     password?: string;
+    totp_enabled?: boolean;
+    last_login_at?: string | null;
+    last_login_ip?: string | null;
     created_at: string;
     updated_at: string;
     status: Status;
@@ -26,7 +31,10 @@ export interface IRole {
 // }
 
 export interface UserProfile extends User {
-    email: string;
+    email?: string | null;
+    username?: string;
+    totp_enabled?: boolean;
+    totp_required?: boolean;
     bindings: Binding[];
 }
 

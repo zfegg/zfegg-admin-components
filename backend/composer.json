@@ -35,6 +35,7 @@
         "zfegg/api-doctrine-pack": "^0.1.0",
         "zfegg/attachment-handler": "^0.2.1",
         "zfegg/content-validation": "^6.1.0",
+        "remotemerge/totp-php": "^1.3",
         "zfegg/psr11-symfony-cache": "^0.4.0"
     },
     "require-dev": {

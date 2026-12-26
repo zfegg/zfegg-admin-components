@@ -33,10 +33,9 @@ const RoleSelect: FC<Props> = (
 
     const resources = useService(Resources);
     const roles = useMemo(() => resources.createDataSource<IRole>('admin/roles', {paginator: false}), [])
+    const toId = (item: ValueType) => (item && typeof item === 'object' ? item.id : item)
     const scalarValue = value && (
-        valueObj
-            ? (isArray(value) ? (value as IRole[]).map(val => val.id) : (value as IRole).id)
-            : value
+        isArray(value) ? value.map(toId) : toId(value)
     ) as SelectProps['value']
 
     useEffect(() => {
@@ -55,6 +54,7 @@ const RoleSelect: FC<Props> = (
 
             return (
                 <Select
+                    {...props}
                     mode="multiple"
                     allowClear
                     placeholder="选择角色"
@@ -62,17 +62,17 @@ const RoleSelect: FC<Props> = (
                     onSearch={debounceFetcher}
                     notFoundContent={roles.loading ? <Spin size="small" /> : null}
                     value={scalarValue}
-                    onChange={(value, option) => {
+                    onChange={(next, option) => {
+                        let resolved: any = next
                         if (valueObj) {
-                            if (isArray(value)) {
-                                value = value.map(val => roles.get(val as number)) as any[]
+                            if (isArray(next)) {
+                                resolved = next.map(val => roles.get(val as number))
                             } else {
-                                value = roles.get(value as number) as any
+                                resolved = roles.get(next as number)
                             }
                         }
-                        onChange && onChange(value, option)
+                        onChange && onChange(resolved, option)
                     }}
-                    {...props}
                 >
                     {options}
                 </Select>
