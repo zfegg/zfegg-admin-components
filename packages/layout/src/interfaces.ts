@@ -1,15 +1,10 @@
-import type {ComponentProps, ComponentType} from 'react';
-import type {MenuDataItem, ProLayout} from '@ant-design/pro-layout';
-import type {DataRouter, RouteObject} from "react-router";
+import type {ComponentType} from 'react';
+import type {HeaderProps, MenuDataItem, ProLayoutProps} from '@ant-design/pro-components';
+import type {DataRouter, LoaderFunctionArgs, RouteObject} from "react-router";
 import {MenuProps} from "antd";
-import {LoaderFunctionArgs} from "react-router-dom";
 import {DependencyContainerInterface} from "@moln/dependency-container";
 
-export type HeaderViewProps = Exclude<
-    Required<ComponentProps<typeof ProLayout>['rightContentRender']>,
-    undefined | false
->;
-
+export type HeaderViewProps = HeaderProps;
 
 export interface AvatarDropdownProps {
     menuItems?: MenuProps['items']
@@ -27,7 +22,7 @@ export interface IConfigProvider {
     // routeWrappers?: Parameters<typeof renderRoutes>[0];
     redirectLogin?: (router: DataRouter) => void;
     avatarDropdownProps?: AvatarDropdownProps
-    layoutProps?: ComponentProps<typeof ProLayout>
+    layoutProps?: ProLayoutProps
 }
 
 export type RouteConfig = RouteObject & Omit<MenuDataItem, 'children'> & {
@@ -47,7 +42,7 @@ export interface RouteConfigItem extends Omit<RouteConfig, 'children'> {
 
 export type RouteConfigMap = Record<string, RouteConfigItem>;
 
-export interface LoaderArgs extends LoaderFunctionArgs {
+export interface LoaderArgs extends Omit<LoaderFunctionArgs, "context"> {
     context: DependencyContainerInterface
 }
 

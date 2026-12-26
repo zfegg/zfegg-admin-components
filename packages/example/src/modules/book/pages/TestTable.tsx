@@ -1,5 +1,5 @@
 import React, {Component, useMemo} from "react";
-import {PageContainer} from "@ant-design/pro-layout";
+import {PageContainer} from "@ant-design/pro-components";
 import {Button, Card, Space} from "antd";
 import {ColumnType, DeleteButton, FormDrawer, Table,} from "@zfegg/admin-data-source-components";
 import {injectServices} from "@moln/react-ioc";

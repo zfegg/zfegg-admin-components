@@ -1,5 +1,5 @@
 import React, {Component, FC, useMemo, useState} from "react";
-import {PageContainer} from "@ant-design/pro-layout";
+import {PageContainer} from "@ant-design/pro-components";
 import {Button, Space} from "antd";
 import {
     DeleteButton,

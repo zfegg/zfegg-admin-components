@@ -1,8 +1,8 @@
 import {Button, List, Typography} from "antd";
 import React, {useEffect, useState} from "react";
 import {useService} from "@moln/react-ioc";
-import {PageContainer} from "@ant-design/pro-layout";
-import ProCard from "@ant-design/pro-card";
+import {PageContainer} from "@ant-design/pro-components";
+import {ProCard} from "@ant-design/pro-components";
 import ProfileService from "../../services/ProfileService";
 import {UserProfile} from "../../interfaces";
 

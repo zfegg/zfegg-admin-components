@@ -2,7 +2,7 @@ import {useService} from "@moln/react-ioc";
 import React, {FC} from "react";
 import {Button, Dropdown} from "antd";
 import {DownOutlined, ProjectOutlined} from "@ant-design/icons";
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 import {observer} from "mobx-react-lite";
 import ProjectAvatar from "../../components/ProjectAvatar";
 import ProjectService from "../../services/ProjectService";

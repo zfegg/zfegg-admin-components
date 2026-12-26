@@ -10,8 +10,7 @@ const lazyWrapper = (lazy: LazyFn, container: DependencyContainerInterface): Laz
         const tmpLoader = result.loader
         if (typeof tmpLoader == "function") {
             loader = (props) => {
-                props.context = container
-                return tmpLoader(props)
+                return tmpLoader({...props, context: container} as unknown as typeof props)
             }
         }
 

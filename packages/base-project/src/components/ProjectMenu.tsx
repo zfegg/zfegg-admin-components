@@ -5,7 +5,7 @@ import {useService} from "@moln/react-ioc";
 import ProjectAvatar from "../components/ProjectAvatar";
 import {observer} from "mobx-react-lite";
 import ProjectService from "../services/ProjectService";
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 import {useRequest} from "ahooks";
 
 const ProjectMenu: FC = observer(() => {

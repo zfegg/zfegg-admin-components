@@ -1,7 +1,7 @@
-import React, {useEffect, useRef} from "react";
+import React, {MutableRefObject, useEffect, useRef} from "react";
 import {IDataSource} from "@moln/data-source";
 import {observer} from "mobx-react-lite";
-import AntdProTable, {ProTableProps} from "@ant-design/pro-table";
+import {ProTable as AntdProTable, ProTableProps} from "@ant-design/pro-components";
 import {ProColumnType} from "./interfaces";
 import {fromDataSourceFilterToFilterValues, fromFilterValuesToDSFilters, initTable} from "./internal/utils";
 import {ProFormInstance} from "@ant-design/pro-components";
@@ -22,7 +22,7 @@ function initSearchable<T extends Record<string, any>, ValueType>(
     search: ProTableProps<T, FilterValues, ValueType>['search'],
     columns: ProColumnType<T, ValueType>[],
 ): ProTableProps<T, FilterValues, ValueType> {
-    const form = useRef<ProFormInstance>();
+    const form = useRef<ProFormInstance | undefined>(undefined) as MutableRefObject<ProFormInstance | undefined>;
 
     useEffect(() => {
         if (!search) {

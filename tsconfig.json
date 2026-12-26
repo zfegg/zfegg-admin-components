@@ -5,7 +5,8 @@
       "@zfegg/admin-admin": ["packages/admin/src"],
       "@zfegg/admin-layout": ["packages/layout/src"],
       "@zfegg/admin-base-project": ["packages/base-project/src"],
-      "@zfegg/admin-data-source-components": ["packages/data-source-components/src"]
+      "@zfegg/admin-data-source-components": ["packages/data-source-components/src"],
+      "@moln/data-source/dist/interfaces": ["node_modules/@moln/data-source/dist/interfaces.d.ts"]
     }
   },
   "extends": "./tsconfig.base.json"

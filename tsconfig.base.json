@@ -13,7 +13,10 @@
     "strict": true,
     "forceConsistentCasingInFileNames": true,
     "module": "ESNext",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@moln/data-source/dist/interfaces": ["node_modules/@moln/data-source/dist/interfaces.d.ts"]
+    },
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,

@@ -1,7 +1,7 @@
 import {ComponentProps, ReactNode} from "react";
 import {Form} from "antd";
 import {JSONSchema7} from "json-schema";
-import {SelectProps} from "rc-select";
+import {SelectProps} from "antd";
 
 export type Rules = Exclude<ComponentProps<typeof Form.Item>['rules'], undefined>;
 

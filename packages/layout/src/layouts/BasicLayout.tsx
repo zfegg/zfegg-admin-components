@@ -1,7 +1,7 @@
 import React, {createElement, FC, Suspense, useMemo} from 'react';
-import {PageLoading, ProLayout, ProLayoutProps} from '@ant-design/pro-layout';
+import {PageLoading, ProLayout, ProLayoutProps} from '@ant-design/pro-components';
 import './BasicLayout.less';
-import {generatePath, Link, Outlet, useLocation, useMatches, useParams, useRouteLoaderData} from 'react-router-dom';
+import {generatePath, Link, Outlet, useLocation, useMatches, useParams, useRouteLoaderData} from 'react-router';
 import {IConfigProvider} from '../interfaces';
 import {useService} from '@moln/react-ioc';
 import {CONFIG_KEY} from '../constants';

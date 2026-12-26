@@ -11,7 +11,7 @@ import {
     useDataSource,
     valueEnumToOptions,
 } from "@zfegg/admin-data-source-components";
-import {PageContainer} from "@ant-design/pro-layout";
+import {PageContainer} from "@ant-design/pro-components";
 import {observer} from "mobx-react-lite";
 import RoleTag from "../components/RoleTag";
 import {Binding, IConfigProvider, IUser} from "../interfaces";

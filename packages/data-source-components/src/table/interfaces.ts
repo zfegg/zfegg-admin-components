@@ -1,5 +1,5 @@
 import {TableColumnType as AntdColumnType} from "antd";
-import {ProColumnType as AntdProColumnType} from "@ant-design/pro-table";
+import {ProColumnType as AntdProColumnType} from "@ant-design/pro-components";
 import {OperatorKeys} from "@moln/data-source";
 import {FilterElement} from "../filters/interfaces";
 

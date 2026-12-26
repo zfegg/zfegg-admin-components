@@ -1,8 +1,8 @@
 import React, {ComponentProps, FC} from "react";
 import {Card, List} from "antd";
 import {useService} from "@moln/react-ioc";
-import {Link} from "react-router-dom";
-import {PageContainer} from "@ant-design/pro-layout";
+import {Link} from "react-router";
+import {PageContainer} from "@ant-design/pro-components";
 import {BasicLayout} from "@zfegg/admin-layout";
 import {observer} from "mobx-react-lite";
 import ProjectService from "../services/ProjectService";

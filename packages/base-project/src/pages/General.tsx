@@ -1,8 +1,8 @@
 import {FC, ReactNode, useMemo, useState} from "react";
-import {PageContainer} from "@ant-design/pro-layout";
+import {PageContainer} from "@ant-design/pro-components";
 import {useService} from "@moln/react-ioc";
 import {Resources} from "@moln/data-source";
-import ProCard from "@ant-design/pro-card";
+import {ProCard} from "@ant-design/pro-components";
 import {Button, Col, Form, Input, notification, Popconfirm, Row, Space} from "antd";
 import {Project} from "../interfaces";
 import {useRequest} from "ahooks";

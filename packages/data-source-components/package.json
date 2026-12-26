@@ -1,6 +1,6 @@
 {
   "name": "@zfegg/admin-data-source-components",
-  "version": "0.4.8",
+  "version": "0.5.0",
   "license": "MIT",
   "author": "Moln <moln.xie@gmail.com>",
   "scripts": {
@@ -10,18 +10,18 @@
     "prepare": "npm run build"
   },
   "dependencies": {
-    "@moln/data-source": "^0.5.5 || ^0.6.0",
+    "@moln/data-source": "^0.5.5 || ^0.6.2",
     "@moln/react-ioc": "^0.1.3",
     "lodash": "*",
     "mobx": "^6.3.2",
     "mobx-react-lite": "^4.1.0",
-    "react-router-dom": "^7"
+    "react-router": "^8"
   },
   "peerDependencies": {
-    "@ant-design/pro-table": ">=3.9.1",
-    "antd": "^5.0.0",
-    "react": ">=17",
-    "react-router-dom": "^7"
+    "@ant-design/pro-components": ">=3.1.16-0",
+    "antd": "^6.0.0",
+    "react": ">=19.2.7",
+    "react-router": "^8"
   },
   "module": "dist/es/index.js",
   "main": "dist/cjs/index.js",

@@ -1,5 +1,5 @@
 import {FC, ReactNode, useEffect, useState} from 'react';
-import {PageLoading} from '@ant-design/pro-layout';
+import {PageLoading} from '@ant-design/pro-components';
 import {useService} from '@moln/react-ioc';
 import Authentication from '../services/Authentication';
 

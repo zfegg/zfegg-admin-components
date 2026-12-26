@@ -1,7 +1,7 @@
-import {ProFieldValueType} from "@ant-design/pro-utils";
+import {ProFieldValueType} from "@ant-design/pro-components";
 import {OperatorKeys} from "@moln/data-source";
 import isArray from "lodash/isArray";
-import {DefaultOptionType} from "rc-select/lib/Select";
+import {DefaultOptionType} from "antd/es/select";
 import {OperatorsAttr} from "./interfaces";
 
 export const operatorMessages = {

@@ -13,11 +13,12 @@ import {useRequest} from "ahooks";
 import ProjectService from "../services/ProjectService";
 import ProjectAvatar from "../components/ProjectAvatar";
 import {Outlet, useLocation, useParams, useMatches} from "react-router";
-import {MenuDataItem, PageLoading} from '@ant-design/pro-layout';
+import {PageLoading} from '@ant-design/pro-components';
 import {Card} from "antd";
 import type {DataRouter as Router} from "react-router";
 
 type Props = ComponentProps<typeof BasicLayout>;
+type MenuList = Parameters<NonNullable<NonNullable<Props['menu']>['request']>>[1];
 
 const ProjectLayout: FC<Props> = (props) => {
 
@@ -31,7 +32,7 @@ const ProjectLayout: FC<Props> = (props) => {
     const {loading, data: projects} = useRequest(() => ps.fetchProjects())
     const project = projects?.find(item => item.id === projectId)
     const [menuLoading, setMenuLoading] = useState(true)
-    const [menus, setMenus] = useState<MenuDataItem[]>([])
+    const [menus, setMenus] = useState<MenuList>([])
     const layoutRoute = useMemo(() => {
         const route = getter(router.routes, matches[0].id.split("-").map(Number))!
         return withoutRouteElementKey(route)

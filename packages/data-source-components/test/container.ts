@@ -8,7 +8,7 @@ import {Resources} from "@moln/data-source";
 import Ajv from "ajv";
 import qs from 'qs';
 import addFormats from "ajv-formats"
-import {AjvSchemaList} from '@moln/data-source'
+import {AjvSchemaList} from '@moln/data-source/schema/AjvSchema'
 
 function baseServiceProvider(container: DependencyContainerInterface) {
     container.register('request', () => {

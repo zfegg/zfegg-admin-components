@@ -1,7 +1,12 @@
 import mergeWith from 'lodash/mergeWith';
 import type {DataRouter as Router} from "react-router";
 import {RouteConfig} from "../interfaces"
-import {MenuDataItem} from "@ant-design/pro-layout";
+type FilterableMenu = {
+    name?: string;
+    authorization?: boolean;
+    hideInMenu?: boolean;
+    children?: FilterableMenu[];
+};
 
 export function gotoLogin(router: Router) {
     const location = router.state.location
@@ -64,7 +69,7 @@ export function withoutRouteElementKey(route: RouteConfig) {
 }
 
 
-export const filterMenus = (menus: MenuDataItem[], allowMenus: string[], parent: string[] = []): MenuDataItem[] => {
+export const filterMenus = <T extends FilterableMenu>(menus: T[], allowMenus: string[], parent: string[] = []): T[] => {
     return menus.map((oldMenu) => {
         const menu = {...oldMenu}
         const keys = parent.concat(menu.name!)

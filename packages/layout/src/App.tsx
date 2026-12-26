@@ -1,11 +1,10 @@
 import React, {FC, Suspense} from "react";
 import {useService} from "@moln/react-ioc";
-import {RouterProvider} from "react-router";
+import {RouterProvider} from "react-router/dom";
 import type {DataRouter} from "react-router";
-// import {Router} from 'react-router-dom';
 import {App as AntdApp} from 'antd';
 import "./App.css";
-import {PageLoading} from "@ant-design/pro-layout";
+import {PageLoading} from "@ant-design/pro-components";
 import AxiosInterceptor from "./components/AxiosInterceptor";
 
 

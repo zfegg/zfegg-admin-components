@@ -10,7 +10,7 @@ export default defineConfig(() => {
         server: {
             proxy: {
                 '^/(api|zfegg|uploads)/.*': {
-                    target: 'http://localhost/zfegg/zfegg-admin-components/backend/public/index.php',
+                    target: 'http://localhost:8000',
                     changeOrigin: true,
                 },
             }

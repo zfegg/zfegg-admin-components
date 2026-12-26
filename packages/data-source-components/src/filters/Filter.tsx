@@ -7,7 +7,7 @@ type Props = {
     operators?: OperatorKeys[] | { [key in OperatorKeys]: string },
     value?: FilterValue<string>,
     onChange?: (value: FilterValue) => void,
-    children: ReactElement
+    children: ReactElement<{ value?: unknown; onChange?: (val: any) => void }>
 }
 
 const Filter: FC<Props> = ({children, value, operators, onChange}) => {

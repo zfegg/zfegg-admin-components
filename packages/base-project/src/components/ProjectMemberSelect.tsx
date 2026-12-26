@@ -3,7 +3,7 @@ import {ComponentProps, FC, useEffect, useMemo} from "react";
 import {useService} from "@moln/react-ioc";
 import {Resources} from "@moln/data-source";
 import {Member, ProjectParam} from "../interfaces";
-import {useParams} from "react-router-dom";
+import {useParams} from "react-router";
 import {uniqBy} from "lodash";
 import {UserAvatar} from "@zfegg/admin-layout";
 import {observer} from "mobx-react-lite";

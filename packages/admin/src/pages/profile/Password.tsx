@@ -1,7 +1,7 @@
 import React, {FC, useState} from "react";
 import {Alert, Button, Form, Input, notification} from "antd";
-import {PageContainer} from "@ant-design/pro-layout";
-import {ProCard} from "@ant-design/pro-card";
+import {PageContainer} from "@ant-design/pro-components";
+import {ProCard} from "@ant-design/pro-components";
 import {useService} from "@moln/react-ioc";
 import ProfileService from "../../services/ProfileService";
 

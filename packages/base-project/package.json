@@ -14,8 +14,10 @@
     "ahooks": "^3.1.2"
   },
   "peerDependencies": {
-    "antd": "^5.0.0",
-    "react": ">=17"
+    "@ant-design/pro-components": ">=3.1.16-0",
+    "antd": "^6.0.0",
+    "react": ">=19.2.7",
+    "react-router": "^8"
   },
   "module": "dist/es/index.js",
   "main": "dist/cjs/index.js",

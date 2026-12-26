@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from 'react';
 import {Alert, App, Button, Card, Form, Input} from 'antd';
-import {PageContainer} from '@ant-design/pro-layout';
+import {PageContainer} from '@ant-design/pro-components';
 import {UserProfile} from "../../interfaces";
 import {useService} from "@moln/react-ioc";
 import ProfileService from "../../services/ProfileService";

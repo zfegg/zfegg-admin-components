@@ -2,7 +2,7 @@ import {Tooltip} from "antd";
 import React from "react";
 import {QuestionCircleOutlined} from "@ant-design/icons";
 
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 export default (() => (
     <Tooltip title="Help">
         <div className={"yca-layout-header-action"}>

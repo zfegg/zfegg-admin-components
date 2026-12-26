@@ -11,7 +11,7 @@ import {
 } from "@zfegg/admin-layout";
 import HeadRightAdmin from "./components/HeadRightAdmin";
 import {CONFIG_KEY as ADMIN_CONFIG_KEY, roleSchema, userSchema} from './constants';
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 import {SettingOutlined} from "@ant-design/icons";
 import ProfileService from "./services/ProfileService";
 import Login from "./pages/Login";

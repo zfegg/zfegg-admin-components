@@ -1,4 +1,4 @@
-import {PageContainer} from "@ant-design/pro-layout";
+import {PageContainer} from "@ant-design/pro-components";
 import React, {FC, useMemo, useState} from "react";
 import {Button, Form, Input, Space} from "antd";
 import {
@@ -11,7 +11,7 @@ import {
 import {useService} from "@moln/react-ioc";
 import {Resources} from "@moln/data-source";
 import {EditOutlined} from "@ant-design/icons";
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 import ProjectAvatar from "../components/ProjectAvatar";
 
 const statusEnum =  new Map([

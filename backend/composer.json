@@ -34,12 +34,13 @@
         "symfony/serializer": "^7.0",
         "zfegg/api-doctrine-pack": "^0.1.0",
         "zfegg/attachment-handler": "^0.2.1",
-        "zfegg/content-validation": "^5.4",
+        "zfegg/content-validation": "^6.1.0",
         "zfegg/psr11-symfony-cache": "^0.4.0"
     },
     "require-dev": {
-        "filp/whoops": "^2.7.1",
         "composer/package-versions-deprecated": "^1.10.99",
+        "filp/whoops": "^2.7.1",
+        "guidofaecke/blast-base-url": "^2.0",
         "laminas/laminas-component-installer": "^3.4",
         "laminas/laminas-development-mode": "^3.2",
         "mezzio/mezzio-session-cache": "^1.5",
@@ -49,8 +50,7 @@
         "phpunit/phpunit": "^9.3.7",
         "roave/security-advisories": "dev-master",
         "slevomat/coding-standard": "^8.5",
-        "zfegg/expressive-test": "^0.7.1",
-        "guidofaecke/blast-base-url": "^2.0"
+        "zfegg/expressive-test": "^0.7.1"
     },
     "autoload": {
         "psr-4": {

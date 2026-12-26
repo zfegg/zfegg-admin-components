@@ -10,11 +10,20 @@ use PHPUnit\Framework\TestCase;
 use Prophecy\PhpUnit\ProphecyTrait;
 use Psr\Http\Message\ServerRequestInterface;
 
+use Zfegg\ExpressiveTest\Helper\MakeHttpRequestTrait;
+use Zfegg\ExpressiveTest\Helper\SetupApplicationTrait;
 use function json_decode;
 
 class PingHandlerTest extends TestCase
 {
     use ProphecyTrait;
+    use SetupApplicationTrait;
+    use MakeHttpRequestTrait;
+
+    public function testApi(): void
+    {
+        $this->get('/api/ping')->assertOk();
+    }
 
     public function testResponse(): void
     {

@@ -2,7 +2,7 @@ import {ColumnType, ProColumnType} from "../interfaces";
 import React, {ReactNode, useEffect, useState} from "react";
 import {Button, Card, Col, Form, Row, TableProps} from "antd";
 import {IDataSource, OperatorKeys} from "@moln/data-source";
-import {ProFieldValueType} from "@ant-design/pro-utils";
+import {ProFieldValueType} from "@ant-design/pro-components";
 import {JSONSchema7TypeName} from "json-schema";
 import dayjs from "dayjs";
 import {FilterValue, FilterValues} from "../../filters/interfaces";
@@ -18,7 +18,7 @@ import {getColumnSchema} from "../../utils";
 import {valueEnumToOptions} from "../utils";
 import {Observer} from "mobx-react-lite";
 import {CursorPagination} from "../../pagination";
-import {ProTableProps} from "@ant-design/pro-table";
+import {ProTableProps} from "@ant-design/pro-components";
 import {SortOptions2, DataSourceFilterItem} from "@moln/data-source/dist/interfaces";
 
 type TableFilters = Record<string, [OperatorKeys, any][] | null>
@@ -231,7 +231,7 @@ function normalizeColumns<T extends DataRow,  ValueType = "text">(
                 filter = <TextFilter operators={filterOptions.operators}/>;
             }
         }
-        col.renderFormItem = () => filter
+        col.formItemRender = () => filter
         col.filterDropdown = filterDropdown(field, filter)
 
         return col

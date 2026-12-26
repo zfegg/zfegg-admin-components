@@ -1,6 +1,6 @@
 {
   "name": "@zfegg/admin-layout",
-  "version": "0.3.4",
+  "version": "0.4.0",
   "license": "MIT",
   "author": "Moln <moln.xie@gmail.com>",
   "scripts": {
@@ -12,13 +12,13 @@
   "dependencies": {
     "@moln/dependency-container": "^1.0.6",
     "@moln/react-ioc": "^0.1.2",
-    "react-router-dom": "^7"
+    "react-router": "^8"
   },
   "peerDependencies": {
-    "antd": "^5.0.0",
-    "react": ">=16",
-    "react-router-dom": "^7",
-    "@ant-design/pro-layout": ">=7.16.1"
+    "antd": "^6.0.0",
+    "react": ">=19.2.7",
+    "react-router": "^8",
+    "@ant-design/pro-components": ">=3.1.16-0"
   },
   "module": "dist/es/index.js",
   "main": "dist/cjs/index.js",

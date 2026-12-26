@@ -1,5 +1,4 @@
-import {useSearchParams} from "react-router-dom";
-import {NavigateOptions, useNavigate} from "react-router";
+import {NavigateOptions, useNavigate, useSearchParams} from "react-router";
 import {IDataSource} from "@moln/data-source";
 import isEmpty from "lodash/isEmpty";
 import {useEffect} from "react";
